@@ -14,6 +14,7 @@ Dark blue and turn light blue when hovered.
 ### Text
 When text is on light blue, red, and dark grey backgrounds the text should be light grey.
 When text is on dark blue and light grey backgrounds the text should be dark grey.
+Text should always be at least 20px away from the screen edge and 5px between other visual elements (borders, box shadows, changes in background color, images, etc...)
 
 ### Section Headers
 Text that represents sections of a page should use elements h2 - h5 and should be dark blue.
